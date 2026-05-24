@@ -1,0 +1,13 @@
+<div class="page-accueil">
+  <h1>🏠 Bienvenue sur CatalogueApp !</h1>
+  <p>Navigation Angular — Séance 4 : Routage &amp; Navigation</p>
+
+  <div class="liens-rapides">
+    <h2>Accès rapide</h2>
+    <a routerLink="/produits">Tous les produits</a>
+    <a [routerLink]="['/produits', 5]">Produit #5</a>
+    @for (p of produits; track p.id) {
+      <a [routerLink]="['/produits', p.id]">{{ p.nom }}</a><br>
+    }
+  </div>
+</div>

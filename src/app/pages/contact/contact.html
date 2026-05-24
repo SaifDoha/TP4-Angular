@@ -1,0 +1,12 @@
+<div class="page-contact">
+  <h1>📬 Contact</h1>
+  <form (ngSubmit)="envoyer()">
+    <input [(ngModel)]="nom" name="nom" type="text" placeholder="Votre nom" required />
+    <input [(ngModel)]="email" name="email" type="email" placeholder="Adresse email" required />
+    <textarea [(ngModel)]="message" name="message" placeholder="Votre message" rows="5" required></textarea>
+    <div class="boutons">
+      <button type="submit">📨 Envoyer</button>
+      <button type="button" (click)="rechercherProduit('laptop')">🔍 Chercher un produit</button>
+    </div>
+  </form>
+</div>

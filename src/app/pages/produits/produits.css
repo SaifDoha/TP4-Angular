@@ -1,0 +1,9 @@
+.page-produits { padding: 2rem; }
+.grille-produits { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+.carte-produit { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem; box-shadow: 0 2px 6px rgba(0,0,0,0.07); }
+.carte-produit h3 { margin: 0; color: #1A1A2E; }
+.categorie { color: #888; font-size: 0.85rem; margin: 0; }
+.prix { font-weight: bold; color: #DD0031; margin: 0; }
+.rupture { color: #e53935; margin: 0; }
+.btn-detail { margin-top: auto; padding: 8px 14px; background: #DD0031; color: #fff; border-radius: 4px; text-decoration: none; font-size: 0.9rem; text-align: center; }
+.btn-detail:hover { background: #b0002a; }

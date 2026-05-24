@@ -1,0 +1,6 @@
+.page-404 { padding: 4rem 2rem; text-align: center; }
+.page-404 h1 { font-size: 6rem; color: #DD0031; margin: 0; line-height: 1; }
+.page-404 h2 { font-size: 1.8rem; color: #1A1A2E; margin: 0.5rem 0 1rem; }
+.page-404 p { color: #666; margin-bottom: 1.5rem; }
+.page-404 a { color: #DD0031; text-decoration: none; font-weight: 600; }
+.page-404 a:hover { text-decoration: underline; }
